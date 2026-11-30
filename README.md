@@ -15,3 +15,7 @@ UMU Hostel Nkozi is a browser-based accommodation directory and booking system f
 `sql/1_schema.sql` defines `profiles`, `hostels`, `hostel_images`, and `bookings`, their relationships, indexes, triggers, and table privileges. Row-level security policies restrict profile and booking details to their relevant users, and limit hostel changes and booking decisions to the assigned owner. Public visitors can browse hostel listings and photos. The `owner_message` field stores optional owner-to-student messages. `sql/2_seed_sample_data.sql` contains example hostel listings and photos; `sql/3_assign_unowned_hostels.sql` assigns currently unowned listings to the configured owner account.
 
 `style.css` supplies the shared layout, responsive navigation, forms, hostel cards, status badges, dashboards, and photo gallery styling. The `images/` directory contains local sample photos used by the seed data.
+
+## Search metadata
+
+The public home page uses a descriptive title and a search snippet containing relevant phrases such as “nkozistay,” “student hostels in Nkozi,” and “Uganda Martyrs University.” Login and registration pages describe their purpose, while owner and student dashboards are marked `noindex` because they are account-specific. These metadata help search engines understand and present the public page, but search placement also depends on the site being publicly hosted, crawlable, and indexed; metadata alone cannot guarantee a result or ranking.
