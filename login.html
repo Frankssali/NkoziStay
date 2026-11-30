@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMU Hostel Nkozi, Connect | login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">UMU Hostel <span>Nkozi</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="owner.html">Hostel Owner Portal</a></li>
+                <li><a href="dashboard.html">My Bookings</a></li>
+                <li id="authNavItem"><a href="login.html" class="active">Login</a></li>
+                <li id="regNavItem"><a href="register.html" class="btn-nav">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Log in to access your UMU Hostel Nkozi account.</p>
+
+            <div id="loginAlert" class="alert hidden"></div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required placeholder="Enter your registered email">
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn-primary full-width">Login</button>
+            </form>
+
+            <p class="auth-switch">Don't have an account? <a href="register.html">Register now</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UMU Hostel Nkozi Portal</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

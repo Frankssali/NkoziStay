@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMU Hostel Nkozi | My Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">UMU Hostel <span>Nkozi</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="owner.html">Hostel Owner Portal</a></li>
+                <li><a href="dashboard.html" class="active">My Bookings</a></li>
+                <li id="authNavItem"><a href="login.html">Login</a></li>
+                <li id="regNavItem"><a href="register.html" class="btn-nav">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="dashboard-header">
+            <h1>My Bookings</h1>
+            <p id="dashboardWelcome">View your reservation status and messages from hostel owners.</p>
+        </div>
+
+        <div id="studentAccessDenied" class="auth-card hidden" style="margin: 2rem auto; text-align: center;">
+            <h2>Student Login Required</h2>
+            <p style="margin: 1rem 0;">Please log in with your student account to see your bookings.</p>
+            <a href="login.html" class="btn-primary">Go to Login</a>
+        </div>
+
+        <div id="studentBookingsAlert" class="alert hidden"></div>
+        <div id="studentBookingsList" class="student-booking-list"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UMU Hostel Nkozi Portal</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

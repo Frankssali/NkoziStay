@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMU Hostel Nkozi, Connect | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">UMU Hostel <span>Nkozi</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="owner.html">Hostel Owner Portal</a></li>
+                <li><a href="dashboard.html">My Bookings</a></li>
+                <li id="authNavItem"><a href="login.html">Login</a></li>
+                <li id="regNavItem"><a href="register.html" class="btn-nav">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner (Add your campus/hero banner image in the img tag below) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Ideal Student Hostel in Nkozi</h1>
+            <p>Verified off-campus accommodation around Uganda Martyrs University, Nkozi Trading Centre.</p>
+            
+            <!-- Search & Filter Controls -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search hostel name or place (e.g., Katonga)...">
+                <select id="genderFilter">
+                    <option value="All">All Genders</option>
+                    <option value="Mixed">Mixed</option>
+                    <option value="Female Only">Female Only</option>
+                    <option value="Male Only">Male Only</option>
+                </select>
+                            </div>
+        </div>
+        
+    </section>
+
+    <!-- Hostels Grid Section -->
+    <main class="container">
+        <div class="section-header">
+            <h2>Available Hostels Around UMU Nkozi</h2>
+            <p>Showing verified hostels. Prices are per semester in UGX.</p>
+        </div>
+
+        <!-- home.js fills this grid with every hostel stored in the Supabase "hostels" table -->
+        <div class="hostel-grid" id="hostelGrid"></div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalHostelName">Book Hostel</h2>
+            <p id="modalHostelPrice" class="price-tag"></p>
+            <form id="bookingForm">
+                <input type="hidden" id="bookingHostelId">
+                <div class="form-group">
+                    <label>Student Full Name</label>
+                    <input type="text" id="studentName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label>UMU Registration Number</label>
+                    <input type="text" id="studentRegNo" required placeholder="e.g., 2026-B071-12345">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number (WhatsApp/Call)</label>
+                    <input type="tel" id="studentPhone" required placeholder="e.g., 0770 333 000">
+                </div>
+                <div class="form-group">
+                    <label>Room Type</label>
+                    <select id="roomType">
+                        <option value="Single Room">Single Room</option>
+                        <option value="Double Room (Shared)">Double Room (Shared)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary full-width">Confirm Room Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Photo Gallery Modal (hostel + room pictures) -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-content">
+            <span class="close-btn" onclick="closeGallery()">&times;</span>
+            <h2 id="galleryTitle">Photos</h2>
+            <div id="galleryGrid" class="gallery-grid"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 UMU Hostel Nkozi Portal | Uganda Martyrs University Off-Campus Housing</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

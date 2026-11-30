@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMU Hostel Nkozi, Connect | Hostel Owner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+        <nav class="navbar">
+            <div class="logo">UMU Hostel <span>Nkozi</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="owner.html" class="active">Hostel Owner Portal</a></li>
+                <li><a href="dashboard.html">My Bookings</a></li>
+                <li id="authNavItem"><a href="login.html">Login</a></li>
+                <li id="regNavItem"><a href="register.html" class="btn-nav">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Access Guard Message (Shown if user is not logged in as an owner) -->
+        <div id="ownerAccessDenied" class="auth-card hidden" style="margin: 3rem auto; text-align: center;">
+            <h2>Hostel Owner Access Only</h2>
+            <p style="margin: 1rem 0;">Please log in with a <strong>Hostel Owner</strong> account to list or manage hostels.</p>
+            <a href="login.html" class="btn-primary">Go to Login</a>
+            <a href="register.html" class="btn-secondary" style="margin-left: 10px;">Register as Owner</a>
+        </div>
+
+        <!-- Main Owner Dashboard (Shown when logged in as Hostel Owner) -->
+        <div id="ownerDashboard" class="hidden">
+            <div class="dashboard-header">
+                <div>
+                    <h1>Hostel Owner Dashboard</h1>
+                    <p id="ownerWelcomeText">Manage your Nkozi hostel listings and student reservations.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Form to Add a New Hostel -->
+                <div class="card">
+                    <h3>Register New Hostel</h3>
+                    <form id="addHostelForm">
+                        <div class="form-group">
+                            <label>Hostel Name</label>
+                            <input type="text" id="newHostelName" required placeholder="e.g., St. Jude Hostel">
+                        </div>
+                        <div class="form-group">
+                            <label>Location / Distance from UMU Gate</label>
+                            <input type="text" id="newHostelLocation" required placeholder="e.g., 5 mins walk from Main Gate">
+                        </div>
+                        <div class="form-group">
+                            <label>Price per Semester (UGX)</label>
+                            <input type="number" id="newHostelPrice" required placeholder="e.g., 450000">
+                        </div>
+                        <div class="form-group">
+                            <label>Gender Policy</label>
+                            <select id="newHostelGender">
+                                <option value="Mixed">Mixed</option>
+                                <option value="Female Only">Female Only</option>
+                                <option value="Male Only">Male Only</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Available Rooms</label>
+                            <input type="number" id="newHostelRooms" required min="1" value="10">
+                        </div>
+                        <div class="form-group">
+                            <label>Short Description (optional)</label>
+                            <input type="text" id="newHostelDescription" placeholder="e.g., Quiet hostel with a reading room">
+                        </div>
+                        <div class="form-group">
+                            <label>Amenities (comma separated)</label>
+                            <input type="text" id="newHostelAmenities" required placeholder="Wi-Fi, Security Guard, Water Tank, Reading Room">
+                        </div>
+
+                        <!-- PHOTO UPLOAD: the owner picks image files from their phone/computer.
+                             owner.js uploads them to Supabase Storage and saves the links. -->
+                        <div class="form-group">
+                            <label>Hostel Cover Photo (JPG/PNG, max 3 MB)</label>
+                            <input type="file" id="newHostelCover" accept="image/*" required data-preview="coverPreview">
+                            <div id="coverPreview" class="preview-row"></div>
+                        </div>
+                        <div class="form-group">
+                            <label>Room Photos (optional - you can select several)</label>
+                            <input type="file" id="newHostelRoomPhotos" accept="image/*" multiple data-preview="roomPreview">
+                            <div id="roomPreview" class="preview-row"></div>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Publish Hostel to Home Page</button>
+                    </form>
+                </div>
+
+                <!-- Manage Existing Hostels & View Bookings -->
+                <div>
+                    <div class="card" style="margin-bottom: 2rem;">
+                        <h3>Manage Listed Hostels</h3>
+                        <p class="subtitle">Update available rooms or delete your listings. Changes reflect immediately on the Home page.</p>
+                        <div id="ownerHostelList" class="owner-list"></div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Student Room Bookings</h3>
+                        <p class="subtitle">Confirm a booking, or cancel it to give the room back.</p>
+                        <div id="ownerBookingsList" class="owner-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UMU Hostel Nkozi Portal</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="owner.js"></script>
+</body>
+</html>
