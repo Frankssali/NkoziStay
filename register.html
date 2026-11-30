@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMU Hostel Nkozi, Connect | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">UMU Hostel <span>Nkozi</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="owner.html">Hostel Owner Portal</a></li>
+                <li><a href="dashboard.html">My Bookings</a></li>
+                <li id="authNavItem"><a href="login.html">Login</a></li>
+                <li id="regNavItem"><a href="register.html" class="active btn-nav">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <h2>Create an Account</h2>
+            <p class="subtitle">Join UMU Hostel Nkozi to book rooms or manage your hostel.</p>
+            
+            <div id="registerAlert" class="alert hidden"></div>
+
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" required placeholder="e.g., Tamale Henry">
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail">Email Address</label>
+                    <input type="email" id="regEmail" required placeholder="e.g., henry@umu.ac.ug">
+                </div>
+
+                <div class="form-group">
+                    <label for="regPhone">Phone Number</label>
+                    <input type="tel" id="regPhone" required placeholder="e.g., 0777555432">
+                </div>
+
+                <div class="form-group">
+                    <label for="regRole">I am registering as a:</label>
+                    <select id="regRole" required>
+                        <option value="student">UMU Student</option>
+                        <option value="owner">Hostel Owner / Custodian</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required minlength="6" placeholder="Minimum 6 characters">
+                </div>
+
+                <button type="submit" class="btn-primary full-width">Register Account</button>
+            </form>
+
+            <p class="auth-switch">Already have an account? <a href="login.html">Login here</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UMU Hostel Nkozi Portal</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
