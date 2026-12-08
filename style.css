@@ -1,7 +1,9 @@
 :root {
-    --primary: #7a1c1c;      /* UMU Maroon */
+    --primary: #7a1c1c;
+    /* UMU Maroon */
     --primary-dark: #571212;
-    --accent: #d4af37;       /* Gold Accent */
+    --accent: #d4af37;
+    /* Gold Accent */
     --bg-light: #f4f6f9;
     --text-dark: #222222;
     --text-muted: #666666;
@@ -33,7 +35,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 .logo {
@@ -60,7 +62,8 @@ body {
     transition: color 0.2s;
 }
 
-.nav-links a:hover, .nav-links a.active {
+.nav-links a:hover,
+.nav-links a.active {
     color: var(--accent);
 }
 
@@ -124,7 +127,8 @@ body {
     border-radius: 8px;
 }
 
-.search-box input, .search-box select {
+.search-box input,
+.search-box select {
     padding: 0.7rem;
     border: 1px solid var(--border);
     border-radius: 5px;
@@ -168,7 +172,7 @@ body {
     background: var(--white);
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     display: flex;
     flex-direction: column;
     transition: transform 0.2s;
@@ -300,11 +304,12 @@ body {
     padding: 2rem;
 }
 
-.auth-card, .card {
+.auth-card,
+.card {
     background: var(--white);
     padding: 2rem;
     border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
     width: 100%;
 }
 
@@ -329,7 +334,8 @@ body {
     font-size: 0.9rem;
 }
 
-.form-group input, .form-group select {
+.form-group input,
+.form-group select {
     width: 100%;
     padding: 0.7rem;
     border: 1px solid var(--border);
@@ -430,7 +436,7 @@ body {
     margin-bottom: 0.75rem;
 }
 
-.student-booking-card p + p {
+.student-booking-card p+p {
     margin-top: 0.35rem;
 }
 
@@ -451,17 +457,24 @@ body {
     color: white;
 }
 
-.btn-danger { background: #c0392b; }
-.btn-update { background: #2980b9; }
+.btn-danger {
+    background: #c0392b;
+}
+
+.btn-update {
+    background: #2980b9;
+}
 
 /* Modal */
 .modal {
     display: none;
     position: fixed;
     z-index: 1000;
-    left: 0; top: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.6);
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
     align-items: center;
     justify-content: center;
 }
@@ -477,7 +490,8 @@ body {
 
 .close-btn {
     position: absolute;
-    top: 15px; right: 20px;
+    top: 15px;
+    right: 20px;
     font-size: 1.5rem;
     cursor: pointer;
 }
@@ -493,50 +507,125 @@ footer {
 }
 
 @media (max-width: 768px) {
-    .hero, .dashboard-grid {
+
+    .hero,
+    .dashboard-grid {
         grid-template-columns: 1fr;
     }
+
     .navbar {
         flex-direction: column;
         gap: 0.8rem;
     }
 }
 
-/* =====================================================================
-   NEW STYLES (added for the Supabase version)
-   ===================================================================== */
+
+/* NEW STYLES (added for the Supabase version)*/
+
 
 /* Placeholder shown when a hostel has no cover photo yet */
-.no-photo { color: #777; font-size: 0.9rem; }
+.no-photo {
+    color: #777;
+    font-size: 0.9rem;
+}
 
 /* "View photos" button on a hostel card */
-.gallery-btn { margin-bottom: 0.6rem; }
+.gallery-btn {
+    margin-bottom: 0.6rem;
+}
 
 /* Photo gallery pop-up */
-.gallery-content { max-width: 800px; max-height: 90vh; overflow-y: auto; }
+.gallery-content {
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 1rem;
     margin-top: 1rem;
 }
-.gallery-grid img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; }
-.gallery-grid figcaption { font-size: 0.8rem; color: var(--text-muted); text-align: center; }
+
+.gallery-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.gallery-grid figcaption {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: center;
+}
 
 /* Image file inputs on the owner form + live previews */
-.form-group input[type="file"] { padding: 0.5rem; background: #fafafa; }
-.preview-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
-.preview-row img { width: 70px; height: 70px; object-fit: cover; border-radius: 6px; border: 1px solid var(--border); }
+.form-group input[type="file"] {
+    padding: 0.5rem;
+    background: #fafafa;
+}
+
+.preview-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.preview-row img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
 
 /* Owner list: small thumbnail next to the hostel name */
-.owner-item-info { display: flex; align-items: center; gap: 0.8rem; }
-.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 6px; }
+.owner-item-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+}
 
 /* Booking status badges */
-.status { padding: 0.1rem 0.6rem; border-radius: 20px; font-size: 0.75rem; font-weight: bold; margin-left: 0.4rem; text-transform: capitalize; }
-.status-pending   { background: #fff3cd; color: #856404; }
-.status-confirmed { background: #d4edda; color: #155724; }
-.status-cancelled { background: #f8d7da; color: #721c24; }
-.btn-success { background: #1b6e32; }
+.status {
+    padding: 0.1rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-left: 0.4rem;
+    text-transform: capitalize;
+}
 
-button:disabled { opacity: 0.6; cursor: not-allowed; }
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-confirmed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.btn-success {
+    background: #1b6e32;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

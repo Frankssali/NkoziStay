@@ -1,13 +1,4 @@
-/* =====================================================================
-   home.js  -  HOME PAGE (index.html)
-   =====================================================================
-   What this page does:
-     1. Loads all hostels (with their extra photos) from the database
-     2. Draws one card per hostel
-     3. Lets the visitor search / filter by gender policy
-     4. Opens a photo gallery for a hostel
-     5. Lets a logged-in STUDENT book a room
-   ===================================================================== */
+
 
 let allHostels = [];       // every hostel loaded from the database
 let currentUser = null;    // the logged-in person (or null)
@@ -20,7 +11,7 @@ async function startHomePage() {
 
     await loadHostels();
 
-    // Search as the visitor types or changes the dropdown
+    //Search as the visitor types or changes the dropdown
     document.getElementById("searchInput").addEventListener("input", filterHostels);
     document.getElementById("genderFilter").addEventListener("change", filterHostels);
     document.getElementById("bookingForm").addEventListener("submit", submitBooking);

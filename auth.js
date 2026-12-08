@@ -1,10 +1,3 @@
-/* =====================================================================
-   auth.js  -  REGISTER and LOGIN pages
-   =====================================================================
-   Uses Supabase Auth, which stores the (encrypted) password for us.
-   Our own details (name, phone, role) travel with the sign-up request
-   and a database trigger copies them into the "profiles" table.
-   ===================================================================== */
 
 async function startAuthPage() {
     // Show "Hi, Name" in the menu if someone is already logged in

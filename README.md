@@ -1,6 +1,84 @@
-# UMU Hostel Nkozi
+# UMU HOSTEL PORTAL NKOZI
+This is a web-based platform desined to help Student of Uganda Martyrs University(UMU), find suitable and affordable accomodation around the University. The website connects students with hostel owners by providing information ab out  avaiolable hostels, roomtypes, prices, and accomodation facilities. It is aiming at making the process of finding and selecting accomodation easier, fastewr, and more convient. Students can also book hostel room in different hostels such as Katonga hostel, Kavuma Hostel, Byabeni Hostel, Bbosa Hostel amongothers.
 
-UMU Hostel Nkozi is a browser-based accommodation directory and booking system for students and hostel owners near Uganda Martyrs University, Nkozi. Its interface is built with HTML and CSS, while JavaScript handles page behavior and communicates with Supabase. The application separates browsing, authentication, owner management, and student booking history into distinct pages, with shared helpers and database rules keeping their behavior consistent.
+## The problem being solved.
+Students joining Uganda Martyres University often exprience difficulties finding suitable accommodation aroud the university.
+
+Some of the major challenges include:
+Limited Information , students may not have reliable information about hostel availability around the Universitryt.
+
+Difficulty Finding Accommodation, students sometimes have to physically move from one hostel to another searching for available rooms.
+
+Lack of price information, it can be difficult to compare hostel prices before vising the accommodation.
+
+Time wastage , Moving around seaching for accommodation consumes students' time nd money.
+
+Communication challenges, students may find it difficult to contact hostel owners and confirm room availability.
+
+# Purpose and Uses of the Website
+The website is designed to serve three main groups of users.
+# Students can;
+* Register and login to the website
+* View available hostels around UMU
+* View hostel photographs and accomodation facilities.
+* Compare single and double room prices.
+* View detailed information about selected hostels.
+* Seach for suitable accommodation.
+* Contact Hostel owner for further information.
+
+
+# Hostel Owner
+* Register and create accounts.
+* Add their hostels to the platform.
+* Upload hostel and room photographs
+* Provide room descriptions and prices.
+* Manage their hostel information
+* Update room availability.
+
+## Main Objectives
+* To simplify the process of finding accommodation for UMUn students.
+* To connect students with hostel owners.
+* To provide crear information about hostel facilities and prices.
+* To reduce the time and money spent searching for accommodation.
+* To promote the use of technology in solving accommodation challenges.
+
+## Main features
+* Home page
+* Student registration and login
+* Hostel owner registration and Dashbord
+* Hostel listing
+* Single and Double room pricing
+* Hostel details
+
+## Expected benefits
+* Make accommodation seaching easier for students
+* Improve communication between students and hostel owner.
+* Save student time and transportation costs in finding accommodation.
+* Improve access to hostel information around UMU
+
+
+## Technology used
+* HTML, used tostructure the website.
+*  CSS, Used to design and style the website 
+* JavaScript, used to provide interactive functionality
+* Supabase , used for backend services, database management and authetication.
+* GitHub, Used for sourse code management and project collaboration.
+
+## Challenges I faced while building the website and how I solved them
+During the development of UMU Hostel website, I encountered several technical challenges. However, I used used research, consultations and available technical resouses to find solusions.
+
+* I faced a difficult hosting the website online so that users could access it through the internet instead of only running it locally on my computer. I conducted reseach on different free website hosting platform and also engaged with people who know more than me.
+
+* Some javaScript functions were difficult to understsnd and implement, particularly when dealing with complex code and interactive website features. I consulted AI tools and I also used YOUTUBE video. And also used engaged with some year threes who do Computer Sciences.
+
+## Skills and knowledge Gained
+* Through developing this website I gained practical experience in HTML structure, Javascript, user authetication and Database. I have improved more in Web development technology.
+
+## What I can improve in this web Development project if given more time
+* Including the google map showing the location of each Hostel
+* Introducing a page where students can engage and find roomates
+* Adding the inside University halls of residence into the web site
+* Introducing a dashbord for University admin.
 
 ## Application flow
 

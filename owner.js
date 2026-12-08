@@ -1,13 +1,6 @@
-/* =====================================================================
-   owner.js  -  HOSTEL OWNER PORTAL (owner.html)
-   =====================================================================
-   What this page does (only for users whose role = "owner"):
-     1. Register a NEW hostel, uploading its photos as files
-     2. List the owner's own hostels, change room numbers, delete
-     3. Show student bookings and let the owner confirm / cancel them
-   ===================================================================== */
 
-let owner = null;    // the logged-in owner's profile
+
+let owner = null;   
 
 
 // ---------- START ----------
@@ -41,8 +34,7 @@ async function startOwnerPage() {
 
 
 // ---------- PHOTO PREVIEW ----------
-// Shows small thumbnails of the files the owner picked, BEFORE uploading,
-// so they can see they chose the right pictures.
+// Shows small thumbnails of the files the owner picked, BEFORE uploading
 function previewPhotos(e) {
     const previewBox = document.getElementById(e.target.dataset.preview);
     previewBox.innerHTML = "";
